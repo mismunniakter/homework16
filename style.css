@@ -1,0 +1,98 @@
+a{
+    text-decoration: none;
+}
+ul, li{
+    list-style: none;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+#pass_toggler.dark_body {
+    background-color: black;
+    color: #fff;
+}
+
+#pass_toggler{
+    background-color: #30336b;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#pass_toggler input{
+    border: none;
+    outline: none;
+    padding: 17px 30px;
+    border-top-left-radius: 25px;
+
+}
+#pass_toggler input::placeholder{
+    color: rgb(9, 60, 17);
+    
+}
+#pass_toggler .btns{
+    width: 50px;
+    height: 50px;
+    overflow: hidden;
+    border-bottom-right-radius: 25px;
+    
+}
+#pass_toggler .btns button{
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background-color: #9c88ff;
+    color: #fff;
+    transition: 0.5s;
+}
+#pass_toggler .btns .btn_up.active{
+    transform: translateY(-100%);
+}
+#pass_toggler .btns .btn_down.active{
+    transform: translateY(-100%);
+}
+#pass_toggler .btns button:last-child{
+    background-color: #D6A2E8;
+}
+
+.dark_toggler{
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid #fff;
+    overflow: hidden;
+
+}
+.dark_toggler button{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: 0.4s ease-in-out;
+}
+.dark_toggler button:last-child{
+    background-color: #fff;
+    color: black
+}
+.dark_toggler .sun.test{
+    transform: translateY(-100%);
+}
+.dark_toggler .moon.test{
+    transform: translateY(-100%);
+    
+}
